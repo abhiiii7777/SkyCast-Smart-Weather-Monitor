@@ -1,0 +1,38 @@
+[
+    {
+        "city": "Pune",
+        "temperature": 21.75,
+        "condition": "scattered clouds",
+        "checked_at": "2026-12-29T23:51:53.279727+05:30"
+    },
+    {
+        "city": "Mumbai",
+        "temperature": 24.99,
+        "condition": "haze",
+        "checked_at": "2026-12-29T23:52:07.204383+05:30"
+    },
+    {
+        "city": "Thāne",
+        "temperature": 24.95,
+        "condition": "haze",
+        "checked_at": "2026-12-29T23:52:16.520315+05:30"
+    },
+    {
+        "city": "Dubai",
+        "temperature": 21.67,
+        "condition": "clear sky",
+        "checked_at": "2026-12-29T23:52:37.604393+05:30"
+    },
+    {
+        "city": "End",
+        "temperature": 5.05,
+        "condition": "broken clouds",
+        "checked_at": "2026-12-29T23:52:58.767190+05:30"
+    },
+    {
+        "city": "Kolhāpur",
+        "temperature": 22.71,
+        "condition": "clear sky",
+        "checked_at": "2026-12-29T23:54:32.491617+05:30"
+    }
+]
